@@ -1,0 +1,48 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliotecă Digitală - Comunitatea TW</title>
+    <link rel="stylesheet" href="{% static 'books_style.css' %}">
+    <link rel="stylesheet" href="{% static 'cursor.css' %}">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <h1>Comunitatea de Tehnologii Web 2025</h1>
+            <nav>
+                <a href="{% url 'home' %}">Acasă</a>
+                <a href="{% url 'galerie' %}">Galerie</a>
+                <a href="{% url 'universities' %}">Facultăți</a>
+                <a href="{% url 'chatbot' %}">ChatBot</a>
+                <a href="{% url 'books' %}" class="active">Cărți</a>
+                <a href="{% url 'login' %}">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Căutare Cărți & Resurse (Open Library API)</h2>
+
+        <form id="searchForm">
+            <input id="queryInput" type="text" placeholder="Caută o carte sau un subiect (ex: python, django, web)...">
+            <button id="searchBtn" type="submit">Caută</button>
+        </form>
+
+        <p id="status" aria-live="polite"></p>
+
+        <div id="results"></div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Comunitatea de Tehnologii Web</p>
+        </div>
+    </footer>
+
+    <script src="{% static 'books.js' %}"></script>
+    <script src="{% static 'cursor.js' %}"></script>
+</body>
+</html>

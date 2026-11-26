@@ -26,3 +26,6 @@ def login(request):
 
 def register(request):
     return render(request, "register.html")
+
+def books(request):
+    return render(request, "books.html")

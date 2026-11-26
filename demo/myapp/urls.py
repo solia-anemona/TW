@@ -11,4 +11,5 @@ urlpatterns = [
     path('chatbot/', views.chatbot, name='chatbot'),
     path('login/', views.login, name='login'),
     path('register/', views.register, name='register'),
+    path('books/', views.books, name='books'),
 ]
